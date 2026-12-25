@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="#334155" stroke-width="1" stroke-opacity="0.4"/>
+  <path d="M 40 14 Q 100 3 160 14 T 280 14 T 400 14 T 520 14 T 640 14 T 760 14 T 880 14 T 1000 14 T 1160 14" fill="none" stroke="url(#divLine)" stroke-width="2" stroke-dasharray="14 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="600" cy="14" r="3.5" fill="#818cf8">
+    <animate attributeName="r" values="2.5;4.5;2.5" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
